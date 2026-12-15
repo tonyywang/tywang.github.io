@@ -6,6 +6,12 @@
     --self: #213e60;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 @font-face {
     font-family: iconFont;
     src: url('downloads/Socialico-Regular.eot');
@@ -17,9 +23,10 @@
 
 body {
 	height: 100%;
-	font: 18px 'Lato', Arial, serif;
+	font: 18px/1.65 'Lato', Arial, sans-serif;
 	margin: 0;
     background-color: #f5f5f5;
+    color: var(--default);
 }
 
 
@@ -28,27 +35,26 @@ body {
     transition: all 0.5s ease;
     margin-left: auto;
     margin-right: auto;
+    width: 100%;
     max-width: 1230px;
     min-height: 100vh;
 }
 
 .left-wrapper {
     display: flex;
-    flex-grow: 1;
-    width: 27.5%;
-    flex-grow: 1;
+    flex: 0 0 27.5%;
+    min-width: 0;
     min-height: 100vh;
     margin-left: auto;
 }
 
 .right-wrapper {
     display: flex;
-    flex-grow: 2;
+    flex: 0 0 72.5%;
     transition: all 0.5s ease;
     margin-left: auto;
     margin-right: auto;
-    width: 67.5%;
-    flex-grow: 2;
+    min-width: 0;
     min-height: 100vh;
     margin-right: auto;
 }
@@ -74,12 +80,21 @@ body {
     min-height: 100vh;
     z-index: 999;
     transition: all 0.3s;
-    line-height: 1.7em;
+    line-height: 1.65;
     letter-spacing: .025em;
     box-sizing: border-box;
     padding-left: 4rem;
     padding-right: 4rem;
     background-color:#fafafa;
+}
+
+#content,
+#sidebar,
+.item,
+.news-item,
+.about,
+.block {
+    overflow-wrap: break-word;
 }
 
 #content.is-scrolled {
@@ -139,6 +154,22 @@ p {
     color: var(--default);
 }
 
+.about p {
+    margin: 0 0 1.25rem;
+}
+
+.research-list {
+    list-style: disc;
+    margin: 0.75rem 0 1.5rem;
+    padding-left: 1.5rem;
+    color: #262626;
+}
+
+.research-list li {
+    margin: 0.45rem 0;
+    padding-left: 0.25rem;
+}
+
 img {  
     max-width: 60%;  
     height: auto;
@@ -163,8 +194,8 @@ img {
     margin: 0;
 }
 
-ul {
-    list-style-type: none;
+.list {
+    list-style: none;
 }
 
 .list a {
@@ -268,11 +299,22 @@ ul {
     display: none;
 }
 
+@media (min-width: 981px) and (max-width: 1100px) {
+    #sidebar {
+        padding-right: 2rem;
+    }
+
+    #content {
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+}
+
 @media (max-width: 980px) {
 
     body {
         height: 100%;
-        font: 16px 'Lato', Arial, serif;
+        font: 16px/1.6 'Lato', Arial, sans-serif;
         margin: 0;
         background-color: #fff;
     }
@@ -292,10 +334,10 @@ ul {
     }
     
     #sidebar {
-        width: 80%;
+        width: 100%;
         position: block;
         margin: auto;
-        padding: 0;
+        padding: 0 1.25rem;
         top: 0;
         left: 0;
         height: auto;
@@ -309,7 +351,7 @@ ul {
     
     #content {
         flex: none;
-        width: 80%;
+        width: 100%;
         position: block;
         margin: auto;
         top: 0;
@@ -319,7 +361,8 @@ ul {
         transition: all 0.3s;
         line-height: 1.6em;
         letter-spacing: .02em;
-        padding-left: 0;
+        padding: 0 1.25rem;
+        background-color: #fff;
     }
     
     .about {
@@ -328,7 +371,7 @@ ul {
     
     h1 {
         color: var(--highlight);
-        font-size: 2rem;
+        font-size: 1.8rem;
         font-weight: 400;
     }
     
@@ -364,7 +407,7 @@ ul {
     }
     
     img {  
-        max-width: 30%;  
+        max-width: 120px;
         height: auto;
         margin-bottom: 1.25em;
     }
@@ -403,8 +446,8 @@ ul {
     }
     
     .update {
-        width: 90%;
-        float: right;
+        width: 100%;
+        float: none;
         margin: 0;
     }
     
@@ -421,5 +464,55 @@ ul {
     .footer {
         display: block;
         padding-bottom: 1em;
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        font-size: 16px;
+    }
+
+    #sidebar,
+    #content {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .sidebar-nav {
+        margin-top: 1.5rem;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2,
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    .photo {
+        margin-top: 1.25rem;
+    }
+
+    img {
+        max-width: 96px;
+    }
+
+    .research-list {
+        padding-left: 1.25rem;
+    }
+
+    .block {
+        margin: 1.5rem 0;
+    }
+
+    .news-item {
+        display: block;
+    }
+
+    .date {
+        display: inline-block;
+        margin-right: 0.25rem;
     }
 }
