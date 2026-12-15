@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Tony Yicheng Wang</title>
+	<meta charset="utf-8"/>
+	<link rel="stylesheet" type="text/css" href="../old.css">
+	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700|Lora:400,700" rel="stylesheet">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+	<script src="../main.js"></script>
+</head>
+<body>
+	<div class="wrapper">
+        <div class="navcontainer">
+            <nav>
+                <div class="navbrand">
+                    <a href="/index.html" class="naveffect"><h2>TONY WANG</h2></a>
+                </div>
+                <div class="navlinks">
+                    <a href="./portfolio.html" class="naveffect">Projects</a>
+                </div>
+            </nav>
+        </div>
+        <div id="header">
+            <div class="align-header">
+                <div class="intro">
+                  <h1>Twitch Plays meets VR and zombies</h1>
+                </div>
+            </div>
+            <div class="hero-image"><img src="http://www.tonyywang.com/portfolio/photos/ttd-hero.png"></div> 
+        </div>
+        <div id="contentWrapper" class="center">
+            <h3>OVERVIEW</h3>
+            <div class="summary">
+                <div class="callout">
+                    <p>It's not easy putting yourself out there in front of people while streaming live. I worked with a talented group of student researchers, designers, and developers to create a playful tool for <a href="http://twitch.tv">Twitch.tv</a> streamers to have fun with their audiences.
+                    <p class="callout-p"><b>Problem:</b></p>
+                    <p>How can we make VR a social experience?</p>
+                    <p class="callout-p"><b>Solution:</b></p>
+                    <p>Develop a collaborative VR game for Twitch streamers that combines improvisational storytelling, zombie slaying, and asynchronous gameplay called The Talking Dead.</p>
+                    <p class="callout-p"><b>Project Details:</b></p>
+                    <p>Student project, 2 month duration, 5 team members</p>
+                </div>
+                <div class="cols">
+                    <div class="col">
+                        <p class="header">Methods</p>
+                        <p>Game Design</p>
+                        <p>Experience Prototyping</p>
+                        <p>Coding in C#</p>
+                        <p>User Testing</p>
+                    </div>
+                    <div class="col">
+                        <p class="header">Responsibilities</p>
+                        <p>Chatbot Developer</p>
+                        <p>Game Designer</p>
+                        <p>Tester</p>
+                    </div>
+                    <div class="col">
+                        <p class="header">Deliverables</p>
+                        <p>Working VR prototype built in Unity</p>
+                    </div>
+                </div>
+            </div>
+            <p>Our code is available on <a href="https://github.com/cameron-erdogan/The-Talking-Dead">GitHub</a>. I coded the chatbot and word queue mechanics in collaboration with the tech lead.</p>
+            <p class="click">We had several user testing participants don the Oculus Rift to pit their storytelling skills against hoardes of zombies. Words were fed into the system by other testers viewing the game as Twitch chat.</p> 
+            <div class="video">
+                <iframe width="1120" height="630" src="https://www.youtube.com/embed/jJN9MFyA5Sc?rel=0&amp" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+            <h3>PROCESS</h3>
+            <div class="about">
+                <h4>Introduction: Why Twitch?</h4>
+                <div class="content">
+                    <p class="full-col">
+                        Twitch.tv is one of the world's largest online communities. Over 2 million broadcasters stream on Twitch with a majority of the content focusing on games. Inspired by a number of cool events on Twitch like Twitch Plays Pokemon, <b>I teamed up with four other graduate students to prototype an experience that doesn't yet exist in popular form.</b>
+                    </p>
+                    <p class="full-col">
+                        Our group knew we wanted to connect streamers and viewers. After brainstorming a number of ideas ranging from idle games to an online version of mafia, <b>we settled on a simple but powerful concept: developing a game that streamers can use to practice speaking on air.</b>
+                    </p>
+                    <div class="one-img">
+                        <img src="http://www.tonyywang.com/portfolio/photos/ttd-live.png">
+                        <p class="caption">A live stream of our prototype showing both the player's view in the center of the screen and the chat on the right-side column.</p>
+                    </div>
+                </div>
+                <h4>Ideation: The Dawn of The Talking Dead</h4>
+                <div class="content">
+                    <p class="full-col">
+                    <b>We started our process focusing on two core themes:</b> facilitating streamer-viewer interactions and using game design to make streaming in front of others feel like more of a game. A teammate came up with an inspiring idea to help new streamers feel less nervous speaking in front of an audience. From this, we knew we had the core concept for our game.</p>
+                    <p class="full-col">Trailblazers in gaming like SEGA's Typing of the Dead and Twitch.tv's Twitch Plays Pokemon phenomenon became inspiration for our project. No one had seemed to put all of these different themes together, so we decided to challenge ourselves to create something totally new. Thus, The Talking Dead was born.
+                    </p>
+                    <div class="two-cols">
+                        <div class="two-img">
+                        <img src="http://www.tonyywang.com/portfolio/photos/twitchplayspokemon.gif">
+                        </div>
+                        <div class="two-img">
+                        <img src="http://www.tonyywang.com/portfolio/photos/typing-of-dead.png">
+                        </div>
+                    </div>
+                </div>
+                <h4>Iteration: Fast or slow zombies?</h4>
+                <div class="content">
+                    <p class="full-col">
+                    As we debated the complex mechanisms a game would need in order to be fun and helpful to budding streamers, <b>we realized that the most natural way for viewers to communicate with a streamer is through Twitch chat.</b> Combined with the challenge of asymmetric gameplay, we would have to allow viewers to interact with the game through chat. Ultimately, we settled on the idea of having a player speaking into the game to destroy zombies sent by viewers typing commands.
+                    </p>
+                    <p class="full-col">
+                    Before building anything though, our team knew we needed to test the game concept first to get a feel for the gameplay. Experience prototyping, in which we had testers play reproduce the actions of the player and zombies in reality, provided valuable feedback on our concept.
+                    </p>
+                    <div class="one-img">
+                    <img src="http://www.tonyywang.com/portfolio/photos/ttd-experience-prototyping.jpg">
+                    <p class="caption">We had four players play zombies while one more player told a story.</p>
+                    </div>
+                    <p class="full-col">
+                    Our playtest revealed the following:
+                    </p>
+                    <ul>
+                        <div>
+                        <p>Good</p>
+                        <li>The game was fun for our storytellers.</li>
+                        </div>
+                        <div>
+                        <p>Meh</p>
+                        <li>Storytellers found the game harder when the zombies moved fast.</li>
+                        <li>Some zombie players wanted to troll the game.</li>
+                        </div>
+                        <div>
+                        <p>Bad</p>
+                        <li>Storytellers found it hard to simply tell a story without any scaffolding.</li>
+                        <li>Zombie players felt that they didn't have enough agency.</li>
+                        </div>
+                    </ul>
+                    <p class="full-col">
+                    To make sure our game design would be able to accommodate some of the gameplay imbalances we found, our team gathered to debate the game mechanics. <b>We integrated a number of new mechanics in our final design directly based on feedback from our experience prototype</b> such as a word queue to prevent spamming, a performance aggregator to modify zombie speed, and a prompt for storytellers.
+                    </p>
+                    <div class="one-img">
+                        <img src="http://www.tonyywang.com/portfolio/photos/TTD-gamediagram.svg"> 
+                        <p class="caption">Our final design document illustrated using feedback loops.</p>
+                    </div>
+                </div>
+                <h4>Development: It lives!</h4>
+                <div class="content">
+                <p>
+                While our tech lead built out the core game components and our artists built UI elements, <b>I developed the chatbot for connecting with the Twitch client using Twitch's API.</b> Written in C#, the chatbot possesses several features critical to the chat players' experiences.
+                </p>
+                <div class="one-img">
+                    <img src="http://www.tonyywang.com/portfolio/photos/ttd-chatbot-development.png">
+                </div>
+                <div class="two-one">
+                    <p class="large-col">Players can use the command !word to feed a word into the word queue, and !vote up or !vote down to provide performance feedback into the aggregator. To prevent abuse, both word queue and aggregator have built-in mechanisms against spam. The word queue also checks for non-sense or inappropriate words against an internal dictionary.</p>
+                    <img class="small-img" src="http://www.tonyywang.com/portfolio/photos/talkingdead-chatbot.gif">
+                </div>
+                </div>
+            </div>
+        </div>
+        <footer id="footer">
+            <div class="icons">
+                <p class="copyright">© Tony Wang 2019</p>
+            </div>
+        </footer>
+	</div>
+</body>
+</html>
