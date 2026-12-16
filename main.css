@@ -120,7 +120,6 @@ h1 {
 }
 
 h2 {
-    font-variant: small-caps;
     color: var(--highlight);
     margin: 0;
     font-size: 1.4rem;
@@ -129,7 +128,6 @@ h2 {
 }
 
 h3 {
-    font-variant: small-caps;
     color: var(--highlight);
     font-size: 1.4rem;
     margin: 0;
@@ -635,7 +633,7 @@ body.minimal-home h2 {
     margin: 0 0 1rem;
     color: #222;
     font-family: 'Archivo', Arial, sans-serif;
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     font-weight: 500;
     letter-spacing: 0;
 }
