@@ -521,8 +521,8 @@ img {
 body.minimal-home {
     min-height: 100vh;
     height: auto;
-    background: #fcfdfd;
-    color: #33424e;
+    background: #fff;
+    color: #333;
     font: clamp(20px, 1.55vw, 23px)/1.75 'Archivo', Arial, sans-serif;
 }
 
@@ -538,7 +538,7 @@ body.minimal-home {
     align-items: flex-start;
     gap: 1.25rem;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid #dce5eb;
+    border-bottom: 1px solid #e8e8e8;
 }
 
 .home-portrait {
@@ -556,7 +556,7 @@ body.minimal-home {
 
 body.minimal-home h1 {
     margin: 0 0 0.75rem;
-    color: #263b4b;
+    color: #222;
     font-family: 'Archivo', Arial, sans-serif;
     font-size: clamp(2.5rem, 6vw, 3.2rem);
     font-weight: 400;
@@ -572,16 +572,16 @@ body.minimal-home h1 {
 
 .home-links a,
 .home-content a {
-    color: #1b7f8a;
+    color: #a95f1a;
     text-decoration: underline;
-    text-decoration-color: #8abac0;
+    text-decoration-color: #dba36f;
     text-underline-offset: 0.2em;
     letter-spacing: 0.025em;
 }
 
 .home-links a:visited,
 .home-content a:visited {
-    color: #1b7f8a;
+    color: #a95f1a;
 }
 
 .home-links a {
@@ -590,14 +590,14 @@ body.minimal-home h1 {
 
 .home-links a:hover,
 .home-content a:hover {
-    color: #1b7f8a;
+    color: #77400d;
     background-color: transparent;
     text-decoration-color: currentColor;
 }
 
 .home-links a:focus-visible,
 .home-content a:focus-visible {
-    outline: 2px solid #1b7f8a;
+    outline: 2px solid #a95f1a;
     outline-offset: 3px;
 }
 
@@ -611,13 +611,13 @@ body.minimal-home h1 {
 
 .home-content p {
     margin: 0 0 1.5rem;
-    color: #33424e;
+    color: #333;
 }
 
 .home-content .research-list {
     margin: 0 0 1.5rem;
     padding-left: 3rem;
-    color: #33424e;
+    color: #333;
 }
 
 .home-content .research-list li {
@@ -628,12 +628,12 @@ body.minimal-home h1 {
 .home-news {
     margin-top: 2.75rem;
     padding-top: 1.5rem;
-    border-top: 1px solid #dce5eb;
+    border-top: 1px solid #e8e8e8;
 }
 
 body.minimal-home h2 {
     margin: 0 0 1rem;
-    color: #263b4b;
+    color: #222;
     font-family: 'Archivo', Arial, sans-serif;
     font-size: 1.4rem;
     font-weight: 500;
@@ -651,11 +651,11 @@ body.minimal-home h2 {
     grid-template-columns: 5rem 1fr;
     gap: 0 1rem;
     padding: 1rem 0;
-    border-bottom: 1px solid #e1e8ed;
+    border-bottom: 1px solid #eee;
 }
 
 .home-news time {
-    color: #627482;
+    color: #666;
     font-size: 1.05rem;
     font-variant-numeric: tabular-nums;
 }
