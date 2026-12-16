@@ -81,7 +81,7 @@ body {
     z-index: 999;
     transition: all 0.3s;
     line-height: 1.65;
-    letter-spacing: .025em;
+    letter-spacing: .03em;
     box-sizing: border-box;
     padding-left: 4rem;
     padding-right: 4rem;
@@ -116,6 +116,7 @@ h1 {
     font-size: 3rem;
     font-weight: 400;
     margin: 1rem 0;
+    padding-bottom: 0.5rem;
 }
 
 h2 {
@@ -520,26 +521,44 @@ img {
 body.minimal-home {
     min-height: 100vh;
     height: auto;
-    background: #fff;
-    color: #333;
-    font: 17px/1.75 'Lato', Arial, sans-serif;
+    background: #fcfdfd;
+    color: #33424e;
+    font: clamp(20px, 1.55vw, 23px)/1.75 'Archivo', Arial, sans-serif;
 }
 
 .home-page {
-    width: min(100% - 3rem, 720px);
+    width: min(calc(100% - 3rem), 760px);
     margin: 0 auto;
     padding: clamp(2.5rem, 8vw, 5.5rem) 0 4rem;
 }
 
 .home-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid #e8e8e8;
+    border-bottom: 1px solid #dce5eb;
+}
+
+.home-portrait {
+    width: 120px;
+    height: 120px;
+    flex: 0 0 120px;
+    margin: 0;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.home-heading {
+    min-width: 0;
 }
 
 body.minimal-home h1 {
     margin: 0 0 0.75rem;
-    color: #222;
-    font-size: clamp(2rem, 6vw, 2.6rem);
+    color: #263b4b;
+    font-family: 'Archivo', Arial, sans-serif;
+    font-size: clamp(2.5rem, 6vw, 3.2rem);
     font-weight: 400;
     line-height: 1.2;
     letter-spacing: -0.035em;
@@ -553,25 +572,32 @@ body.minimal-home h1 {
 
 .home-links a,
 .home-content a {
-    color: #8a4c18;
+    color: #1b7f8a;
     text-decoration: underline;
-    text-decoration-color: #d7b79d;
+    text-decoration-color: #8abac0;
     text-underline-offset: 0.2em;
+    letter-spacing: 0.025em;
+}
+
+.home-links a:visited,
+.home-content a:visited {
+    color: #1b7f8a;
 }
 
 .home-links a {
-    font-size: 0.92rem;
+    font-size: 1.05rem;
 }
 
 .home-links a:hover,
 .home-content a:hover {
-    color: #56300f;
+    color: #1b7f8a;
+    background-color: transparent;
     text-decoration-color: currentColor;
 }
 
 .home-links a:focus-visible,
 .home-content a:focus-visible {
-    outline: 2px solid #8a4c18;
+    outline: 2px solid #1b7f8a;
     outline-offset: 3px;
 }
 
@@ -584,32 +610,33 @@ body.minimal-home h1 {
 }
 
 .home-content p {
-    margin: 0 0 1.15rem;
-    color: #333;
+    margin: 0 0 1.5rem;
+    color: #33424e;
 }
 
 .home-content .research-list {
-    margin: -0.25rem 0 1.25rem;
-    padding-left: 1.35rem;
-    color: #333;
+    margin: 0 0 1.5rem;
+    padding-left: 3rem;
+    color: #33424e;
 }
 
 .home-content .research-list li {
-    margin: 0.25rem 0;
-    padding-left: 0.2rem;
+    margin: 0.45rem 0;
+    padding-left: 0.5rem;
 }
 
 .home-news {
     margin-top: 2.75rem;
     padding-top: 1.5rem;
-    border-top: 1px solid #e8e8e8;
+    border-top: 1px solid #dce5eb;
 }
 
 body.minimal-home h2 {
     margin: 0 0 1rem;
-    color: #222;
-    font-size: 1.15rem;
-    font-weight: 700;
+    color: #263b4b;
+    font-family: 'Archivo', Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
     letter-spacing: 0;
 }
 
@@ -622,25 +649,36 @@ body.minimal-home h2 {
 .home-news li {
     display: grid;
     grid-template-columns: 5rem 1fr;
-    gap: 0 0.8rem;
-    padding: 0.7rem 0;
-    border-bottom: 1px solid #eee;
+    gap: 0 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e1e8ed;
 }
 
 .home-news time {
-    color: #666;
-    font-size: 0.9rem;
+    color: #627482;
+    font-size: 1.05rem;
     font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 560px) {
     body.minimal-home {
-        font-size: 16px;
+        font-size: 19px;
+        line-height: 1.7;
     }
 
     .home-page {
-        width: min(100% - 2rem, 720px);
+        width: min(calc(100% - 2rem), 760px);
         padding-top: 2rem;
+    }
+
+    .home-header {
+        gap: 0.85rem;
+    }
+
+    .home-portrait {
+        width: 96px;
+        height: 96px;
+        flex-basis: 96px;
     }
 
     .home-content {
