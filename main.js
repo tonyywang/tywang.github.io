@@ -1,7 +1,7 @@
 (() => {
-   document.addEventListener('click', (event) => {
+   jQuery(document).on('click', 'a[href^="#"]', function (event) {
       if (
-         event.defaultPrevented ||
+         event.isDefaultPrevented() ||
          event.button !== 0 ||
          event.metaKey ||
          event.ctrlKey ||
@@ -11,19 +11,18 @@
          return;
       }
 
-      const link = event.target.closest('a[href^="#"]');
-      if (!link) {
-         return;
-      }
-
+      const link = this;
       const target = document.getElementById(link.hash.slice(1));
       if (!target) {
          return;
       }
 
       event.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      history.pushState(null, '', link.hash);
+      const duration = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 600;
+      jQuery('html, body').stop().animate({ scrollTop: jQuery(target).offset().top }, duration);
+      if (window.location.hash !== link.hash) {
+         history.pushState(null, '', link.hash);
+      }
    });
 
    const breakpoint = window.matchMedia('(max-width: 980px)');
