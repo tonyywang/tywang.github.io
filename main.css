@@ -1,15 +1,12 @@
-:root {
-    --highlight: #213e60;
-    --link: #e16c00;
-    --hover: #E4E6E9;
-    --default: #333333;
-    --self: #1f909d;
-}
-
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+}
+
+::selection {
+    background: #a95f1a;
+    color: #fff;
 }
 
 @font-face {
